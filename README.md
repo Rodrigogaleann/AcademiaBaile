@@ -44,4 +44,13 @@ Dado que la aplicación consume servicios directamente desde el frontend, la seg
 
 1. Cloná el repositorio:
    ```bash
-   git clone [https://github.com/tu-usuario/AcademiaBaile.git](https://github.com/tu-usuario/AcademiaBaile.git)
+   git clone [https://github.com/RodrigoGaleann/AcademiaBaile.git](https://github.com/RodrigoGaleann/AcademiaBaile.git)
+
+2. Configurá tus credenciales de Supabase (SUPABASE_URL y SUPABASE_ANON_KEY) en el archivo de configuración correspondiente.
+
+3. Abrí el proyecto con Live Server en VS Code o levantalo en un servidor estático local.
+
+👨‍💻 Autor
+Desarrollado por Rodrigo Galeano — Técnico Universitario en Programación (UTN).
+
+📫 Conectemos en LinkedIn www.linkedin.com/in/rodrigo-nicolas-galeano
